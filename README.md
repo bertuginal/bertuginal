@@ -19,6 +19,9 @@
     <img src="https://img.shields.io/badge/Firat_University-Computer_Engineering-blue?style=flat-square" alt="Education" />
   </p>
 
+  <p align="center">
+    https://bertuginal.github.io
+  </p>
 </div>
 
 ---
